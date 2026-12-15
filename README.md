@@ -23,7 +23,7 @@
 <a href="https://nimd.me/journal"><img src="https://img.shields.io/badge/Journal-open-f08a5d?style=for-the-badge&labelColor=162632" alt="Journal"></a>
 <a href="https://nimd.me/resume"><img src="https://img.shields.io/badge/Resume-view-e8917f?style=for-the-badge&labelColor=162632" alt="Resume"></a>
 
-<a href="https://nimd.me/?email"><img src="https://img.shields.io/badge/Email-say_hi-2a4558?style=for-the-badge&logo=gmail&logoColor=white&labelColor=162632" alt="Email"></a>
+<a href="https://go.nimd.me/email"><img src="https://img.shields.io/badge/Email-say_hi-2a4558?style=for-the-badge&logo=gmail&logoColor=white&labelColor=162632" alt="Email"></a>
 <a href="https://go.nimd.me/linkedin"><img src="https://img.shields.io/badge/LinkedIn-connect-2a4558?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=162632" alt="LinkedIn"></a>
 <a href="https://go.nimd.me/yt"><img src="https://img.shields.io/badge/YouTube-watch-2a4558?style=for-the-badge&logo=youtube&logoColor=white&labelColor=162632" alt="YouTube"></a>
 
